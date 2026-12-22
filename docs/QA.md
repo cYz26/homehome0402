@@ -595,3 +595,7 @@ metric-v16 已部署。部署源 `989d02346b543ea49c55e4b544ff550936efc91f`，[A
 metric-v19 已发布，部署源为 `384568ae`。完整 27 项 Chromium 用例通过，线上 53 个文件摘要一致，六个模型 Range 返回 206，缺失资源返回 404。另从公开站点在桌面及手机模拟宽度打开房间，点选衣柜并核对模型尺寸。
 
 [衣柜 3D 机位](https://cyz26.github.io/homehome0402/#view=%7B%22v%22%3A1%2C%22mode%22%3A%22interior%22%2C%22roomId%22%3A%22southeast%22%2C%22section%22%3A%7B%22axis%22%3A%22off%22%2C%22value%22%3A2.8%7D%7D) · [发布流水线](https://github.com/cYz26/homehome0402/actions/runs/42385628366) · [发布收据](evidence/metric-v19/southeast-wardrobe/RESULT.json)
+
+## 发布证据约定
+
+本项目的 Pages 发布回执用 `deploymentSource` 记录实际部署的完整源提交。后续仅添加回执的提交另记。在线核验使用本轮交付清单，逐个模型比对 HTTP 范围响应、Content-Range 和构建中的对应字节。在桌面与窄屏走查图像或分享弹窗，核对打开、内容就绪、关闭与返回。引用本轮实测的文件数、模型数和工作流身份。[发布回执示例](evidence/metric-v20/publication/RESULT.json)
