@@ -596,6 +596,15 @@ metric-v19 已发布，部署源为 `384568ae`。完整 27 项 Chromium 用例�
 
 [衣柜 3D 机位](https://cyz26.github.io/homehome0402/#view=%7B%22v%22%3A1%2C%22mode%22%3A%22interior%22%2C%22roomId%22%3A%22southeast%22%2C%22section%22%3A%7B%22axis%22%3A%22off%22%2C%22value%22%3A2.8%7D%7D) · [发布流水线](https://github.com/cYz26/homehome0402/actions/runs/42385628366) · [发布收据](evidence/metric-v19/southeast-wardrobe/RESULT.json)
 
+## 西北卧室原木床柜试摆 · 2026-12-23
+
+[独立设计档案与重建步骤](design/childroom-oak/README.md) · [图片检查](privacy-review.md#西北卧室原木床柜试摆--2026-12-23)。仅归档，不作为正式房屋模型或 Pages 发布证据。
+
+- 本机从试摆源码重新生成离线 HTML 和两套 GLB，逐文件与归档比对。两个 GLB 均可读取，各 460 个网格、两张内嵌纹理。离线 Chromium 以 1140 和 390 像素宽分别检查两个床宽的五个视角、椅子收放与两级抽屉开合，无页面错误或外部网络请求。390 像素为模拟视口，不是真机。
+- 模型净距按家具外包复核：床至桌沿 75.5 / 60.5 cm，坐用椅后 30.5 / 15.5 cm，收起后 59 / 44 cm。下抽拉出 50 cm 后距东墙 79.5 / 64.5 cm，桌与踏步沿墙错开 6 cm。仅验证试摆位置，不代表实物五金、门窗开启、防坠及承重合格。
+- 用料表逐项复算 286 个公式并比对缓存，两案各 37 项，分组与材料类合计相符。将 A 的床宽、下踏外露进深及上抽盒外深切到 B 的输入，备料与 B 一致。
+- `npm test` 通过 55 项；`npm run build` 输出的 53 个文件与 [metric-v20 公开版本回读](evidence/metric-v20/publication/public-readback.json)的路径和 SHA-256 一致，试摆资料不在站点产物中。
+
 ## 发布证据约定
 
 本项目的 Pages 发布回执用 `deploymentSource` 记录实际部署的完整源提交。后续仅添加回执的提交另记。在线核验使用本轮交付清单，逐个模型比对 HTTP 范围响应、Content-Range 和构建中的对应字节。在桌面与窄屏走查图像或分享弹窗，核对打开、内容就绪、关闭与返回。引用本轮实测的文件数、模型数和工作流身份。[发布回执示例](evidence/metric-v20/publication/RESULT.json)
