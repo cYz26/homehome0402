@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-07",
+  "tool": "built-in image_gen",
+  "kind": "AI-design-visualization",
+  "roomId": "master",
+  "files": [
+    {
+      "source": "sha256:b287e1f84090d1110dc30f3e6c3351ce541027f52ebbb6f14bb29dc6a0a3fb71",
+      "target": "references/generated/master-t-wardrobe-20261107/01-bed-facing.png",
+      "role": "AI方案：靠床面",
+      "originalSha256": "b287e1f84090d1110dc30f3e6c3351ce541027f52ebbb6f14bb29dc6a0a3fb71",
+      "projectSha256": "6424ed0e24211045b9775638525d69cf7c436c0900c68c6ff00f76503f1286e6",
+      "pixelSize": [
+        1672,
+        941
+      ],
+      "rgbaUnchanged": true,
+      "metadataPolicy": "项目check-image-privacy.mjs的PNG白名单，仅移除非显示元数据"
+    },
+    {
+      "source": "sha256:fc49d3be70c209e7806e0d6a63df25d4fff25e97f39c3874d91023407b0d2bd5",
+      "target": "references/generated/master-t-wardrobe-20261107/02-dressing-mirrored.png",
+      "role": "AI方案：更衣面，图4镜像方向",
+      "originalSha256": "fc49d3be70c209e7806e0d6a63df25d4fff25e97f39c3874d91023407b0d2bd5",
+      "projectSha256": "2f8a9d4993a6f6b37dae53b584bbedb091dbdc89a27d88678ccdf63dd5a6451c",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "rgbaUnchanged": true,
+      "metadataPolicy": "项目check-image-privacy.mjs的PNG白名单，仅移除非显示元数据"
+    }
+  ],
+  "visualReview": {
+    "imagesViewed": 6,
+    "bedFacingDetail": "L型木台、下书格、白吊柜、挂衣龛、向床尾木色高柜",
+    "mirroredDirection": "穿衣镜端板在左，开放更衣区在右",
+    "observedPeople": false,
+    "referenceWatermarks": "原参考保留来源水印及截图界面；生成结果无水印或界面"
+  },
+  "limitations": [
+    "两张效果为独立AI机位，不是同源几何渲染，不能据像素核定尺寸或两侧板件对应",
+    "未验证双面柜深、抽屉行程、门窗及主卫通道净距",
+    "未变更共享建筑、Blender、GLB或网站发布清单"
+  ],
+  "publicWebsiteIncluded": false
+}

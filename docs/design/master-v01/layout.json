@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-07",
+  "roomId": "master",
+  "roomIdentity": "西南角最大的卧室",
+  "status": "design-draft-awaiting-user-visual-feedback",
+  "layoutBasis": [
+    "references/revisions/master-20261107/01-bedroom-layout.png",
+    "references/revisions/master-20261107/02-bedroom-layout.png"
+  ],
+  "orientationProposal": {
+    "bedHead": "west",
+    "window": "south",
+    "wardrobeRelativeToBed": "north",
+    "basis": "由参考图床、南窗及柜后通道关系解释，非现场坐标定位"
+  },
+  "bedFacingSide": {
+    "reference": "references/revisions/master-20261107/03-bedside-joinery.png",
+    "features": ["L型床头台", "台下开放书格", "转角小吊柜", "局部挂衣龛和层板", "向床尾过渡为通顶柜门"]
+  },
+  "bathroomFacingSide": {
+    "reference": "references/revisions/master-20261107/04-dressing-side-redacted.png",
+    "horizontalMirror": true,
+    "dimensionReference": "references/revisions/master-20261107/05-bathroom-side-dimension-plan.png",
+    "dimensionBasis": "标记图名义分格，用于外观比例和功能分配",
+    "aFace": {
+      "spanIncludingEndMm": 1580,
+      "outerDoorWidthsMm": [500, 500],
+      "doorPulls": "两只深色竖拉手各靠中缝一侧，等高并排",
+      "innerOpenSpanMm": 500,
+      "innerOpenStorage": "上方挂衣，下方挂裤"
+    },
+    "bFace": {
+      "exposedSpansMm": [510, 510],
+      "exposedSpanMm": 1020,
+      "lowerStorageFromCorner": ["开放挂件格", "靠卫生间墙三抽屉"],
+      "nominalLowerWidthsMm": {"cornerOpenBay": 340, "drawerBank": 680},
+      "lowerSplitBasis": "按参考图水平镜像目测开放格与三抽柜约 1∶2，在 B 面 1020 mm 名义总宽内估配"
+    },
+    "openCorner": "A 面里段与 B 面接成 L 型。中部两块横板同标高、同厚度，在内角处齐平相接。",
+    "outerEndPanel": {"type": "连续整板圆弧收口", "detailMm": 80, "mirror": false}
+  },
+  "materialAppearance": {
+    "reference": "references/revisions/master-20261107/02-bedroom-layout.png",
+    "dominant": "偏灰的米色、低对比细竖纹、哑光外观",
+    "consistentParts": ["通顶柜门", "外露端板", "小吊柜", "内侧大背板", "抽屉面"],
+    "accents": "床头台及少量水平层板浅木色，细长深色把手",
+    "physicalBoardSpecificationConfirmed": false
+  },
+  "currentImages": [
+    "references/generated/master-t-wardrobe-20261107/03-bed-facing-greige-r2.png",
+    "references/generated/master-t-wardrobe-20261107/08-dressing-level-worktop-wide-drawers-r8.png"
+  ],
+  "dimensionSource": "model/site-measurements/2026-10-25.json",
+  "furnitureDimensions": null,
+  "cabinetDepthPartitionValidated": false,
+  "doorAndDrawerClearanceValidated": false,
+  "sharedApartmentSpecChanged": false,
+  "publishedGeometryChanged": false,
+  "releaseManifestChanged": false
+}

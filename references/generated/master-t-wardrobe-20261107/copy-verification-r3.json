@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-07",
+  "tool": "built-in image_gen",
+  "kind": "AI-design-visualization-structure-revision",
+  "roomId": "master",
+  "files": [
+    {
+      "source": "sha256:01453b40fda5227b1aaab6851a43a7d20de4610771615fe93fab097e53b34e52",
+      "target": "references/generated/master-t-wardrobe-20261107/05-dressing-closed-outer-open-inner-r3.png",
+      "originalSha256": "01453b40fda5227b1aaab6851a43a7d20de4610771615fe93fab097e53b34e52",
+      "projectSha256": "8c15c7c373c0acfb8cff973662026c524648456ec4546d3d6dc90954df105bc4",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "rgbaUnchanged": true,
+      "metadataPolicy": "项目check-image-privacy.mjs的PNG白名单"
+    }
+  ],
+  "visualReview": {
+    "imagesViewed": 1,
+    "outerSection": "长柜卫生间侧靠外段为通顶封闭柜门，可见分缝及细长把手",
+    "innerSection": "靠里段开放，上挂衣、下挂裤，尽端三抽屉",
+    "endPanel": "最外端面为连续整板，无镜子及镜框",
+    "dominantMaterial": "延续图1、2的浅灰米色细竖纹哑光外观",
+    "observedPeople": false,
+    "observedWatermarksOrUI": false
+  },
+  "status": "技术副本及目视要求核对通过；用户视觉确认待定",
+  "limitations": [
+    "AI外观图，不是同源几何渲染、实物板材选样或尺寸核定",
+    "双面柜深、门及抽屉开启包络、主卫通道净距尚未核对",
+    "当前床侧图仍为r2；本次仅修订卫生间侧"
+  ],
+  "publicWebsiteIncluded": false
+}

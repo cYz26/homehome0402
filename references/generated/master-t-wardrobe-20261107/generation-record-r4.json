@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-07",
+  "tool": "built-in image_gen",
+  "roomId": "master",
+  "revision": "r4-bathroom-side-proportion",
+  "request": "卫生间侧按新图1的尺寸收窄 B 面，新图2箭头处采用一扇柜门。",
+  "designInterpretation": {
+    "source": "references/revisions/master-20261107/05-bathroom-side-dimension-plan.png",
+    "units": "mm",
+    "bFaceExposedSpans": [
+      510,
+      510
+    ],
+    "bFaceExposedSpan": 1020,
+    "aFaceSpansFromInsideCorner": [
+      500,
+      500,
+      500,
+      80
+    ],
+    "aFaceOuterDoorBay": 500,
+    "aFaceInnerOpenSpan": 1000,
+    "outerEndDetail": 80,
+    "basis": "图纸局部尺寸用于比例与分格。外侧一个 500 mm 分格分配给单门，内侧两个分格用于开放收纳。"
+  },
+  "runs": [
+    {
+      "id": "r4-initial",
+      "prompt": "Use case: precise-object-edit\nAsset type: one photorealistic landscape rendering of the updated bathroom-facing side of the southwest master-bedroom T-shaped wardrobe.\nInputs: image 1 is the clean full landscape render to edit. Image 2 is the user's CAD floor-plan crop, the reference for A and B cabinet proportions. Image 3 is an annotated crop of image 1 whose red arrow identifies the OUTER CLOSED PART of the long cabinet face. The CAD and arrow are only guidance, not content in the output.\nRequired changes, both essential:\n1. NARROW THE REAR PERPENDICULAR B-FACE cabinet. This is the wall-facing bank of three drawers with countertop and lit upper shelf at the far end of the aisle, not the end cap nearest the camera and not the long side. The CAD marks B as two 510 mm spans, 1020 mm of exposed return width in total. Make this entire back return visibly shorter in width than the edit target: a compact approx 1 m rear bank, its front width roughly two-fifths of the height from floor to ceiling, with the countertop, drawers and upper shelf shortening together. In image composition it should read around two-thirds the projected width of image 1's overly wide rear bank, while remaining attached to the A/B inside corner. Keep its vertical height and three drawer levels. Maintain plausible compact dressing-aisle proportions and a usable connection to the reeded-glass bathroom door. Adjust the cabinet junction coherently and keep the original right wall and bathroom doorway. No empty filler strip beyond a shrunken dresser, no arbitrary cropping to fake the narrower B face.\n2. Replace BOTH tall door leaves in the red-arrow area with EXACTLY ONE full-height flush door leaf and exactly ONE slim vertical dark pull. This is on A, the long aisle-facing cabinet face immediately behind the plain foreground end cap. It occupies the outermost nominal 500 mm module from the CAD. Remove the old intermediate vertical split and the second pull, so the new closed outer bay is a single continuous flush panel with one clearly visible slim handle at an edge, with the door perimeter apparent. Keep the roughly 1000 mm of more-inboard A-face open for shelves, short clothes and lower trouser hanging. CAD's A chain is 500 + 500 + 500 + 80 mm from the corner to the round end, with 80 mm referring to the rounded end detail. B's 1020 mm is its exposed span, not cabinet depth. Treat these as proportions and do not print dimensions.\nRead clearly from camera at the entrance: plain rounded end panel on the left → ONE closed full-height door on the long side → inner open hanging bay on the same long side → clearly NARROWER B return with the three drawers. The narrow glass bathroom door remains on the right. Preserve the same room and camera direction; a small perspective adjustment is acceptable only to show all four parts. The bed remains just visible at far left. Keep the quiet matte light greige with fine vertical grain across all cabinet doors, end panel and drawers, pale wood shelf and countertop accents, light wood floor, and warm concealed strip light. Keep the outermost end panel plain and mirror-free. No new furniture, new mirror, oversized walk-in room, arrow, CAD annotation, border, text, people, watermark or logo.\nRender one complete interior view in the same landscape aspect ratio and quality as image 1.",
+      "inputs": [
+        "references/generated/master-t-wardrobe-20261107/05-dressing-closed-outer-open-inner-r3.png",
+        "references/revisions/master-20261107/05-bathroom-side-dimension-plan.png",
+        "references/revisions/master-20261107/06-outer-door-arrow.png"
+      ],
+      "originalOutput": "run:r4-initial",
+      "review": "外侧单门已显示，B 面抽屉缩窄但右侧留缝。"
+    },
+    {
+      "id": "r4-final",
+      "prompt": "Use case: precise-object-edit\nAsset type: final landscape interior visualization of the southwest master-bedroom wardrobe.\nImage 1 is the current candidate and main edit target. Image 2 is the CAD proportion reference. Make a targeted improvement to the far-end B FACE. In image 1 the drawers are narrower but their right edge stops short of the right wall, leaving a visible empty floor-level slot and a wide extra grey backboard strip. Correct that mismatch by tightening the ENTIRE end of the passage around a truly compact B return, not by widening the drawers.\nThe B face is the far wall plane facing camera, perpendicular to A, starting at the inside corner and ending exactly at the right-hand wall. Make the visible B span approximately 1020 mm wide (510 + 510 in image 2), about 40–43% of a 2.5 m nominal floor-to-ceiling height. Its complete width including both ends should look narrow, roughly 60–65% of the older wide B-face design. The upper shelf with light, panel, countertop, and stack of three drawers must share the compact left and right limits. The right drawer/ledge edge lands snugly against the inside right wall with a normal tiny scribe line, zero empty strip or slot. Reproject the right wall and its reeded glass bathroom door coherently if needed, with a continuous wall plane, no extra stub or jog, to convey a narrow realistic dressing space. Keep the B face inside corner connected to A. Keep the depth and openness of the passage, and all parts of the cabinet visible. If needed, use a slightly adjusted entrance camera to see the cabinet proportions without exaggerated wide angle.\nA is the long left side from entry to the B corner. At entrance preserve the rounded solid plain end panel without a mirror. Then show EXACTLY ONE full-height uninterrupted door on A with ONE visible slim black pull, occupying one nominal 500 mm bay. Keep the inner roughly 1000 mm of A open with upper garments, lower trousers and warm shelf lighting. Do not restore the central split or another handle. The outermost end cap is separate from the door and plain. Keep the cream bed glimpse at far left and black-framed reeded glass bathroom door at right. Preserve the current matte light warm-grey/greige fine vertical grain, quiet wood floor, pale wood horizontal accents, and overall lighting.\nThe output is a finished photograph-style landscape design image. No arrows, diagram, labels, text, border, mirror, people, watermark or logo.",
+      "inputs": [
+        "run:r4-initial",
+        "references/revisions/master-20261107/05-bathroom-side-dimension-plan.png"
+      ],
+      "originalOutput": "sha256:b70efb93a476f8408f71d833c904585e9d6fe1f9e527a268b9e6e8b8f6ead8da",
+      "output": "references/generated/master-t-wardrobe-20261107/06-dressing-narrow-b-single-door-r4.png",
+      "review": "B 面整段收窄，抽屉和台面贴合墙角。A 面外段显示一扇通顶门和一只拉手。"
+    }
+  ],
+  "verification": "copy-verification-r4.json",
+  "currentImageSet": [
+    "references/generated/master-t-wardrobe-20261107/03-bed-facing-greige-r2.png",
+    "references/generated/master-t-wardrobe-20261107/06-dressing-narrow-b-single-door-r4.png"
+  ]
+}

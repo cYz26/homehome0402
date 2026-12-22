@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-07",
+  "tool": "built-in image_gen",
+  "roomId": "master",
+  "revision": "r8-flush-worktop-wider-drawer-bank",
+  "request": "红框两块中部横板齐平。B 面右下柜按图二水平镜像的比例加宽。",
+  "plan": "references/revisions/master-20261107/05-bathroom-side-dimension-plan.png",
+  "worktopReference": "references/revisions/master-20261107/08-worktop-alignment-markup.png",
+  "mirroredProportionReference": "references/revisions/master-20261107/04-dressing-side-redacted.png",
+  "design": {
+    "worktop": "A / B 面中部横板同标高、同厚度，内角齐平相接",
+    "bFaceSpanMm": 1020,
+    "nominalLowerWidthsMm": {
+      "leftOpenBay": 340,
+      "rightDrawerBank": 680
+    },
+    "basis": "按图二镜像目测约 1∶2，并按标记图 B 面总宽换算。"
+  },
+  "runs": [
+    {
+      "id": "r8-initial",
+      "prompt": "Use case: precise-object-edit\nAsset type: one realistic full landscape rendering of the updated bathroom-side wardrobe for the southwest master bedroom.\nInput image 1 is the clean 1536 x 1024 edit target. Input image 2 is the user's red-box crop identifying TWO MID-HEIGHT horizontal wood panels around the A/B inside corner, below the shirts and directly over the drawers/accessory opening. Input image 3 is the source cabinet photo; use its HORIZONTALLY MIRRORED lower B layout for proportion. Ignore the screenshot border, annotations, old mirror, white finish and dark exposure of supporting inputs.\nMake two targeted joinery corrections, both essential:\n1. The A-side horizontal shelf below the shirts and B-side countertop above the drawers must be FLUSH at EXACTLY THE SAME INSTALLED HEIGHT. Use the B countertop's existing top elevation as the datum and raise the adjacent A board at the inside corner to meet it. Rebuild these as two same-thickness perpendicular boards meeting edge-to-edge in one flat, continuous L-shaped wood surface. The wood top faces are coplanar and the front edges meet cleanly at the 90-degree inside corner, with no stair step, lip, offset, stacked thickness, overhang at the junction, end-grain block or air gap. Natural perspective still applies: the near edge of A recedes obliquely, but the two edges visibly meet at the SAME point in the corner. The critical zone is around x 737–865 and y 556–628 of the full edit target. This change refers to the middle shelf/worktop highlighted in image 2, not the upper shelves and rods.\n2. WIDEN the three-drawer base cabinet on the viewer's RIGHT of B, to about TWO THIRDS of the complete width under the B counter, as in horizontally mirrored image 3. At nominal B 1020 mm total, depict approximately 680 mm right-hand drawer unit and 340 mm left-hand open accessory bay. Shift the shared vertical partition significantly toward the left/inside corner, from about x=950 to about x=900 in image 1. The right edge of the drawers stays snug to the same right wall. All three grey-beige drawer fronts are identically wide and noticeably wider than the narrow open bay, with the same three vertical levels and horizontal reveals. The narrow left recess remains usable and visibly open with a short accessory rail and one or two belts; the total B face, right wall and dressing passage do not grow or move.\nPreserve the image 1 camera, perspective, bedroom glimpse, right reeded-glass door, floor, walls and warm localized shelf lighting. Preserve the rounded plain outer panel without a mirror and the two closed 500 mm A doors, with the two identical black pulls side by side at the central seam. Keep the open A inner bay with pale shirts and trousers, and keep the top L shelf and rail. Retain the current neutral grey-beige matte low-contrast fine vertical texture on the doors, end panel, backs and drawer faces and the existing light oak on horizontal accents. Keep the existing neutral colors and lighting. In the end there is a flush single mid-height L countertop and a clearly wider right three-drawer base under it. Do not draw annotations or labels. No mirror, red frame, UI, border, people, text, logo or watermark.",
+      "inputs": [
+        "references/generated/master-t-wardrobe-20261107/07-dressing-two-doors-centered-handles-r7.png",
+        "references/revisions/master-20261107/08-worktop-alignment-markup.png",
+        "references/revisions/master-20261107/04-dressing-side-redacted.png"
+      ],
+      "originalOutput": "run:r8-initial",
+      "review": "两块横板已接平，右三抽加宽。B 面下柜在图中向通道突出，需要恢复原进深。"
+    },
+    {
+      "id": "r8-final",
+      "prompt": "Use case: precise-object-edit\nAsset type: one clean photorealistic landscape view of the bathroom-side wardrobe.\nImage 1 is the current candidate and primary edit target, with the correct FLUSH single L mid-height countertop and wider right drawers. Image 2 is the earlier version, provided ONLY to recover the B lower cabinet's original FRONT PLANE, countertop depth and clear passage. Image 3 is the user's original cabinet photo whose lower B layout is to be read HORIZONTALLY MIRRORED.\nMake a small precision correction to the lower far-end B base only. In image 1, the drawer base and worktop project a little too far forward along the right wall, and the right-hand drawer bank occupies almost three quarters of the B width. Recede the B base to the original shallow depth in image 2, so the counter and right drawer front end near the original x≈1060–1065 in this 1536-wide view, rather than x≈1090. Maintain the current room walls and original overall 1020 mm B face. Keep a clearly WIDER three-drawer base on the RIGHT compared to the open bay, but divide the existing lower span at about ONE THIRD of its width from the left end, giving about 340 mm LEFT OPEN and 680 mm RIGHT DRAWERS, 1:2. On this view the partition should be near x≈899–902 with the left inner corner near x≈817 and right edge near x≈1063. The three drawers are still equal-width and flush; the narrower open left bay retains a short accessory rail. Interpret the mirrored photo as proportions only.\nCRITICAL: preserve and clarify the current flush joined mid-height worktop. The A-side board under the shirts and B-side countertop remain EXACTLY coplanar at the same height and thickness. Maintain the continuous edge through the right-angle corner, same pale wood, clean butt or mitred joint. Preserve image 1's successful aligned joint. Do not reproduce the height step from image 2. The upper shelf and rod stay put.\nAll other features follow image 1 exactly: same full wide framing and perspective, wardrobe silhouette and plain mirror-free rounded end, two 500 mm A doors, two matched vertical black handles side-by-side on the center seam, open A inner bay, top shelf and clothing, grey-beige matte fine vertical grain, same light wood floor, bed and right bathroom glass door. Do not change camera, colors, or materials. Finished clean full landscape image, no text, labels, red marks, screenshots, people or logos.",
+      "inputs": [
+        "run:r8-initial",
+        "references/generated/master-t-wardrobe-20261107/07-dressing-two-doors-centered-handles-r7.png",
+        "references/revisions/master-20261107/04-dressing-side-redacted.png"
+      ],
+      "originalOutput": "sha256:30b50f0ec3abf3778dd6891db353bbf2e93eec3649f6efc6ee138eed98279967",
+      "output": "references/generated/master-t-wardrobe-20261107/08-dressing-level-worktop-wide-drawers-r8.png",
+      "review": "台面内角齐平。右三抽柜约占 B 面下柜宽度三分之二，左侧开放格约占三分之一。"
+    }
+  ],
+  "verification": "copy-verification-r8.json",
+  "currentImageSet": [
+    "references/generated/master-t-wardrobe-20261107/03-bed-facing-greige-r2.png",
+    "references/generated/master-t-wardrobe-20261107/08-dressing-level-worktop-wide-drawers-r8.png"
+  ]
+}

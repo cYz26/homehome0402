@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-07",
+  "tool": "built-in image_gen",
+  "roomId": "master",
+  "revision": "r7-mirrored-corner-centered-handles",
+  "request": "A 面外段两扇各 500 mm 柜门，把手同高并排靠中缝。A 内段与 B 面按结构图镜像。柜体主体色和材质以用户再次提供的图为准。",
+  "dimensionReference": "references/revisions/master-20261107/05-bathroom-side-dimension-plan.png",
+  "dimensionsMm": {
+    "aFaceFromOutside": [
+      80,
+      500,
+      500,
+      500
+    ],
+    "aFaceOuterDoorWidths": [
+      500,
+      500
+    ],
+    "aFaceInnerOpenSpan": 500,
+    "bFaceExposedSpans": [
+      510,
+      510
+    ],
+    "bFaceExposedTotal": 1020
+  },
+  "materialReference": "references/revisions/master-20261107/02-bedroom-layout.png",
+  "materialInputProvenance": "r7 使用用户重复提供的原附件，解码 RGBA 与项目材质参考一致。",
+  "runs": [
+    {
+      "id": "r5-two-doors",
+      "prompt": "Use case: precise-object-edit\nAsset type: one realistic landscape view of the updated bathroom-facing wardrobe in the southwest master bedroom.\nImage 1 is the clean current rendering to edit. Image 2 is the user's dimensioned cabinet plan and the exact reference for the A-face module allocation. The latest user correction requires TWO adjacent full-height cabinet doors of 500 mm each on the OUTER part of A. A is the long receding LEFT side of the aisle. Its overall face is three equal 500 mm modules plus the separate 80 mm round-end detail. From the outer entrance going deeper, it reads: 80 mm plain round end detail → 500 mm closed tall leaf → 500 mm closed tall leaf → 500 mm open hanging module → 1020 mm narrow B face across the far end. B is perpendicular and stays at the narrow existing proportion of image 1.\nTargeted edit to A: the single closed tall leaf already present in image 1 is the first 500 mm module. Keep its width. Add a SECOND equally wide full-height flush leaf immediately deeper on the SAME A-face plane, by closing the near half of the currently open two-module section. This extends the closed portion into the current open section so it fills TWO THIRDS of the three A modules in world space, rather than just drawing a center seam within the existing single door. The plane change from rounded blank end cap to A is at approximately x=535 in the 1536 px target. The existing vertical line at x=685 becomes the seam between the two doors. The second closed leaf extends back to about x=765 (allow slight perspective variation), where the last open bay starts. The two leaves have the same real 500 mm width and are naturally foreshortened differently in the perspective view. Show exactly TWO closed leaves separated by ONE center seam and one slim dark pull on each leaf. The plain outer END CAP remains blank, without a mirror or a handle, and is not a third door.\nKeep the innermost 500 mm A bay visibly OPEN with a couple of pale shirts on the upper lit rail and lower trouser storage. Preserve the existing narrow far B-face three-drawer cabinet, matching upper shelf, and flush tight fit to the right wall from image 1. B references 510+510 mm total and must not widen. Keep the same perspective, end cap, room shell, right reeded-glass bathroom door, sliver of cream bed at far left, pale wood horizontal accents, soft lighting and matte light grey-beige subtle vertical grain across all cabinetry. Keep the size of the aisle and all B-face features very close to image 1. The only layout change is the second 500 mm tall door replacing the outer half of the current open bay.\nOutput one full landscape image, clean interior photograph style. No dimensions or labels in the image, no arrow, no diagram, no text, no border, no mirror, no people, no watermark.",
+      "inputs": [
+        "references/generated/master-t-wardrobe-20261107/06-dressing-narrow-b-single-door-r4.png",
+        "references/revisions/master-20261107/05-bathroom-side-dimension-plan.png"
+      ],
+      "originalOutput": "run:r5-two-doors",
+      "review": "恢复双门，每扇采用一个名义 500 mm 分格。"
+    },
+    {
+      "id": "r6-mirrored-inner-corner",
+      "prompt": "Use case: precise-object-edit\nAsset type: revised realistic landscape interior rendering of the southwest master bedroom's bathroom-facing wardrobe.\nInput image 1 is the current clean rendering and edit target, fixing the overall room, narrowed B width, and two outer doors. Input image 2 is the user's structural reference photo. HORIZONTALLY MIRROR the storage layout in image 2 and adapt ONLY its inner OPEN L-shaped cabinet structure to the innermost A bay and the perpendicular far B face in image 1. Input image 3 is the CAD module guide.\nMost important visible change: the existing THREE FULL-WIDTH drawer fronts under the far B-face countertop must become a HALF-WIDTH THREE-DRAWER BANK on the viewer's RIGHT ONLY plus a genuinely OPEN lower compartment on the viewer's LEFT immediately next to the A/B inside corner. In the original structural photo the drawer bank is at the left and the lower open corner is to its right; mirror that arrangement here. Divide the same existing roughly 1020 mm B span into two roughly 510 mm sections: left under-counter opening (recessed open bay with an unobstructed front, optional short rail with two small folded hanging belts or trousers), right three stacked flush drawers against the right wall. The opening must be large and obvious; no drawer front or cabinet door across that left half. Keep the full B countertop spanning both sections. Do not move the right wall or widen B. For the 1536 px edit target, B is around x=826..1048, so the lower open section is approximately x=827..937, drawers x=937..1048.\nAt the corner, join the deepest open A bay and B into a single coherent L-shaped built-in like mirrored image 2. The upper light-oak storage shelf and concealed warm light turn continuously around the corner. The upper clothes rail follows the open shelving, with short light shirts along A. The middle oak worktop also turns the corner as a continuous L at one height; A has a lower trouser rack. The B opening below this worktop is visually distinct from the right drawer stack, in the same grey-beige cabinetry. Upper B remains open. Use plausible cabinet joinery and quiet minimal styling. The two grey-beige full-height closed A doors nearest the viewer remain EXACTLY TWO, each nominal 500 mm with one slim dark pull, with the last nominal 500 mm of A open. Do not add or remove exterior doors. Keep the rounded blank outer end cap without a mirror.\nPreserve the clean image 1 composition and the narrow bathroom-side passage, proportions, pale greige fine vertical matte texture, light oak horizontal accents, bed glimpsed on the left, same right-side reeded-glass bathroom door, ceiling, floor and subdued light. The reference photo supplies structure, not its dark lighting, white cabinet finish, mirror or screenshot elements. Only the inner A–B corner geometry changes, particularly the clearly visible right drawers plus left open bay under the B counter. No labels, diagrams, arrows, text, borders, logos, watermark or people. One complete landscape image.",
+      "inputs": [
+        "run:r5-two-doors",
+        "references/revisions/master-20261107/04-dressing-side-redacted.png",
+        "references/revisions/master-20261107/05-bathroom-side-dimension-plan.png"
+      ],
+      "originalOutput": "run:r6-mirrored-inner-corner",
+      "review": "A、B 转角相接。B 面台下靠转角开放、靠墙三抽。"
+    },
+    {
+      "id": "r7-centered-handles-material",
+      "prompt": "Use case: precise-object-edit\nAsset type: final southwest master-bedroom bathroom-side cabinetry visualization, a single landscape image.\nInputs: image 1 is the CLEAN EDIT TARGET and the only source for geometry and camera. Image 2 is the user's exact MATERIAL reference, the original bedroom view with the grey-beige cupboard at its right. Image 3 is the user's annotated close-up identifying the separated door handles that need to be paired; it is a location hint only. Do not copy the old all-drawer B cabinetry or any annotation from image 3.\nTwo targeted changes:\n1. PAIR THE HANDLES AT THE MIDDLE JOIN OF THE TWO DOORS. In image 1 the two equal nominal 500 mm full-height A-face doors share a vertical center seam at x approximately 641 in the 1536-wide image. Put one thin matte black vertical bar on the inner edge of the left leaf, just left of this seam (around x=631–637), and the second identical black bar on the inner edge of the right leaf, just right of the same seam (around x=645–651). They are directly next to one another across the narrow center reveal, clearly two separate bars, matched length and at the same height, about y=510–626. They look like a tight aligned symmetrical pair for French doors. Remove the former handle at the distant right edge of the right door around x=730, seamlessly restoring the fine grain there. There are exactly two cabinet-door handles total, both adjacent to the central seam. No handle at the rounded end cap or next to the open bay.\n2. Match the DOMINANT CABINET FINISH in image 2 accurately. Observe the tall doors and curved wardrobe end on the right side of image 2: a quiet desaturated neutral grey-beige / grey taupe, matte, subtle closely spaced fine vertical fibrous wood-like texture with low contrast and very little yellow or red. In image 1 the cupboard is too pale peach and warm. Shift all its main panels to the reference's more grey, slightly deeper low-saturation shade, including round end cap, the two doors, A and B exposed cheeks and backboards, lower open B cubby, and three drawers. Use a distinctly grey-based warm neutral, not ivory, pink beige, honey oak, or blue grey. Match fine vertical grain direction and subtle texture, with realistic diffuse daylight and local shading. On the main lit door face the material can read around neutral RGB 167,160,153 like the reference, varying naturally across the planes. Keep the small pale wood horizontal shelves and countertop as accents and keep warm light confined to the open niches. Do not globally re-color the room, floor or bed.\nPRESERVE the complete room and structure from image 1, same camera and composition: two 500 mm closed doors on the OUTER portion of A, 500 mm open bay inward with shirts and trousers, continuous L-shaped upper shelf and countertop around the deep A/B corner, narrow 1020 mm B face with its left under-counter OPEN cubby and right stack of three drawers, round end panel with no mirror, glazed bathroom door at right, cream bed at far left. Do not widen B or turn the left cubby back into drawers. Only handle placement and the dominant panel material change. One clean photorealistic view, no arrow, red box, text, brand marks, screenshot border, people or mirror.",
+      "inputs": [
+        "run:r6-mirrored-inner-corner",
+        "references/revisions/master-20261107/02-bedroom-layout.png",
+        "references/revisions/master-20261107/07-paired-handle-markup.png"
+      ],
+      "originalOutput": "sha256:54fae7522069a7894a55b36992ac51eb1455f3cbcc4b1eebd76155c1d4b46290",
+      "output": "references/generated/master-t-wardrobe-20261107/07-dressing-two-doors-centered-handles-r7.png",
+      "review": "中缝成对拉手与偏灰细竖纹饰面均已目视核对。"
+    }
+  ],
+  "verification": "copy-verification-r7.json",
+  "currentImageSet": [
+    "references/generated/master-t-wardrobe-20261107/03-bed-facing-greige-r2.png",
+    "references/generated/master-t-wardrobe-20261107/07-dressing-two-doors-centered-handles-r7.png"
+  ]
+}

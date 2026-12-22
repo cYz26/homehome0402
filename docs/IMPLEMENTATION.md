@@ -15,6 +15,7 @@
 | 全屋尺寸 | 附件 3 的六个开间、可定位的进深和折段、六樘窗及入户门已落模。墙厚和未闭合短段分开记录。[尺寸依据](dimension-status.md#本次落模--metric-v20) · [标注账本](../model/site-measurements/2026-10-25.json) |
 | 展示 | 首页 13 张图包含确认的 AI 效果与 Cycles 室内场景图，图片底部指示点，保留自动、点选、键盘和手机横滑；实拍、图纸、A / B 备选不进入首页轮播。图廊与图片来源规则见[查看器设计](viewer-design.md#页面与内容) |
 
+- **讨论稿（未落模）**：[西南主卧双面 T 型衣柜](design/master-v01/DESIGN.md)以床侧 r2、卫生间侧 r8 供对照，外观待确认，柜深分配与开启净距待复尺。仅作资料归档，不属于 metric-v20 网站内容。
 - 建筑设计源为 `model/apartment.json`。复杂精装继续使用哈希锁定的 `art_src/apartment-v05.blend`。当前完整源为 `art_src/apartment-v20.blend`，房屋、沙发、书房三个互斥分包共同组成网页和高清模型。当前属性数据为 11 个空间、109 个逻辑构件、730 个源网格。
 - **代码与资源链路**：原生 JavaScript + Three.js + Vite；页面 / 加载入口为 `src/main.js`，3D 会话入口为 `src/viewer.js`，模块分工见[查看器设计](viewer-design.md#模块职责)。重建顺序为建模 → 导出与验证 → 同源渲染 → 数据派生 → 网页优化 → 清单 → 构建，命令统一从 [README](../README.md#独立重建步骤)及 `package.json` 读取。Vite 只暂存清单引用的资源，历史目录不全量上线。
 - 公开站点路径为 `/homehome0402/`。各版部署及线上回读以对应 QA 为准。[发布核对](QA.md#住宅设计档案与全屋尺寸--metric-v20)

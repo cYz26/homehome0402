@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-07",
+  "tool": "built-in image_gen",
+  "roomId": "master",
+  "files": [
+    {
+      "source": "sha256:54fae7522069a7894a55b36992ac51eb1455f3cbcc4b1eebd76155c1d4b46290",
+      "target": "references/generated/master-t-wardrobe-20261107/07-dressing-two-doors-centered-handles-r7.png",
+      "role": "当前卫生间侧效果，A 面双门中缝拉手，A 内段与 B 面镜像开放转角",
+      "originalSha256": "54fae7522069a7894a55b36992ac51eb1455f3cbcc4b1eebd76155c1d4b46290",
+      "projectSha256": "a21760a8be376c4fee85fdb6f3f2b3645f303d3b4f9b1af789e31fca5a2b94b7",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "rgbaUnchanged": true,
+      "metadataPolicy": "项目 check-image-privacy.mjs 的 PNG 白名单"
+    }
+  ],
+  "visualReview": {
+    "aFaceOuterDoorLeaves": 2,
+    "aFaceHandles": "两只黑色竖拉手各贴一扇门的中缝侧边，等高并排",
+    "aFaceInnerZone": "开放上挂衣和下挂裤",
+    "bFace": "较窄的转角柜，上方开放，台下靠 A 面开放格、靠墙三抽屉",
+    "shelvesAndCountertop": "A、B 转角相接",
+    "outerEndPanel": "无镜整板",
+    "material": "主体灰米色、哑光细竖纹，向用户参考图调低暖色",
+    "observedPeople": false,
+    "observedWatermarksOrUI": false
+  },
+  "dimensionBasis": "图示名义分格用于方案表达，柜体复尺、板材选样及开启净距待核。",
+  "publicWebsiteIncluded": false
+}

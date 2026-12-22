@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-07",
+  "tool": "built-in image_gen",
+  "roomId": "master",
+  "files": [
+    {
+      "source": "sha256:b70efb93a476f8408f71d833c904585e9d6fe1f9e527a268b9e6e8b8f6ead8da",
+      "target": "references/generated/master-t-wardrobe-20261107/06-dressing-narrow-b-single-door-r4.png",
+      "role": "当前卫生间侧 AI 草案，B 面收窄，A 面外段单门",
+      "originalSha256": "b70efb93a476f8408f71d833c904585e9d6fe1f9e527a268b9e6e8b8f6ead8da",
+      "projectSha256": "0dd277523983cb42e257c13b540cd6f20d18d1390b47630f4ebab40e9eaca007",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "rgbaUnchanged": true,
+      "metadataPolicy": "项目 check-image-privacy.mjs 的 PNG 白名单"
+    }
+  ],
+  "visualReview": {
+    "bFace": "尽端窄柜的台面、开放格、背板和三抽屉沿同一宽度收口，右端贴墙",
+    "aFaceOuterDoorLeaves": 1,
+    "aFaceOuterDoorPulls": 1,
+    "aFaceInnerZone": "开放挂衣和挂裤区",
+    "outerEndPanel": "无镜整板",
+    "material": "浅灰米色细竖纹哑光",
+    "observedPeople": false,
+    "observedWatermarksOrUI": false
+  },
+  "dimensionBasis": "CAD 局部尺寸用于外观比例。现场复尺及开启净距待核。",
+  "publicWebsiteIncluded": false
+}

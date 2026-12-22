@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-07",
+  "tool": "built-in image_gen",
+  "roomId": "master",
+  "revision": "r2-material-alignment",
+  "status": "current-design-draft-awaiting-user-visual-feedback",
+  "supersedes": "generation-record.json 中两张木色及纯白主体草案；旧图保留历史",
+  "materialReference": "references/revisions/master-20261107/02-bedroom-layout.png",
+  "userRequirement": "衣柜的主体色与这个图中的衣柜颜色材质保持一致",
+  "visualInterpretation": "主体为浅灰米色、低对比细竖纹哑光外观；柜门、吊柜、外露端板、内侧大背板及抽屉面统一。床头台和少量水平层板保留浅木色点缀。未判定实际基材、品牌、型号或施工色号。",
+  "runs": [
+    {
+      "id": "bed-facing-greige-r2",
+      "prompt": "Use case: precise-object-edit\nAsset type: revised bed-facing master-bedroom design visualization.\nInput roles: image 1 is the EDIT TARGET (our current proposed bedroom with oak-and-ivory wardrobe); image 2 is the MATERIAL REFERENCE, the user's original bedroom photo/render.\nPrimary request: Change only the wardrobe's dominant color and material to MATCH THE WARDROBE IN IMAGE 2. User requires this exact visual direction: light desaturated warm grey / greige, a subtly fibrous fine VERTICAL wood-like grain, matte surface, low contrast texture. The large wardrobe panels in image 2 are the material/color truth. Do not use honey oak or plain white for the cabinet body.\nApply the reference greige finish consistently to the tall full-height bed-facing doors, the rounded end cap closest to camera, all exposed tall side and return panels, the suspended small bedside cabinet, and the broad vertical backboards inside the hanging niche. This must look like one unified grey-beige wardrobe, including its end cap, not grey doors plus a white tower.\nRetain only limited PALE natural wood accents on the thin horizontal L-shaped bedside countertop and a few horizontal niche shelves / book cubby edges; these accents should be light and quiet, not orange or yellow, with no broad honey-oak vertical surfaces. Main body area overwhelmingly matches reference 2.\nInvariants: preserve the edit target's exact room, camera, bed location, window seat, bedding, chandelier, floor, reeded-glass bathroom door, T-shaped wardrobe outline, rounded edge, hanging-niche location, suspended cabinet dimensions, L-shaped bedside ledge, lower open book cubbies, shirts, shelf lighting, full-height closed doors, and visible passage. This is a MATERIAL-ONLY REVISION. Do not redesign, move, add or remove architectural or furniture elements; preserve the carefully designed bedside niche from the initial proposal.\nRealistic material under the existing soft daylight and gentle niche lighting; keep background colors stable. The new texture is subtle enough for a residential bedroom and visibly vertical like image 2. No logos, no watermark, no text, no UI, no people. One single landscape image with the exact composition of image 1.",
+      "inputs": [
+        "references/generated/master-t-wardrobe-20261107/01-bed-facing.png",
+        "references/revisions/master-20261107/02-bedroom-layout.png"
+      ],
+      "output": "references/generated/master-t-wardrobe-20261107/03-bed-facing-greige-r2.png",
+      "originalOutput": "sha256:a36f1ee1bbf531cad32048c496eb49e9b9f9ba51c1ea329147c19b7562e75063"
+    },
+    {
+      "id": "dressing-greige-r2",
+      "prompt": "Use case: precise-object-edit\nAsset type: revised reverse dressing-side master-bedroom design visualization, material-only update.\nInput roles: image 1 is the EDIT TARGET (the mirror-ended T-shaped wardrobe with the open dressing aisle at right); image 2 is the user's ORIGINAL MATERIAL REFERENCE for the wardrobe; image 3 is the just-revised bed-side proposal of the SAME wardrobe, to keep material continuity.\nPrimary request: Make the wardrobe's dominant body finish match the original cabinet in image 2 and our updated image 3: a light desaturated grey-beige / greige matte finish with a fine subtle VERTICAL fibrous wood-like grain. This is not plain white and not honey oak. Match the GREIGE tall cabinet panels of image 2, and apply consistently across the whole common cabinet.\nChange the large rounded mirror end cap at LEFT from plain ivory to that fine vertically grained pale greige finish. Change all large vertical carcass panels, divider cheeks and inside backboards from golden oak to the same pale greige. Change the three broad drawer fronts at the BACK of the aisle from white to the same pale greige textured material. Keep only a small amount of quiet light natural wood on the horizontal shelf edges, countertop and rails-supporting ledges, consistent with image 3. Main body surfaces dominate in grey-beige. The mirror and fine dark mirror frame remain a mirror, not replaced with a door or opaque panel.\nInvariants: keep the exact camera and cabinet geometry in image 1, mirror-ended partition on the LEFT, open dressing space on the RIGHT (the user's required horizontally mirrored direction), visible sliver of bed on the far left, original reeded-glass bathroom door on the right, L-shaped open wardrobe interior, upper basket shelves, lit upper shirt rail, lower trouser rack and three-drawer rear bank. Do not move any furniture or change the T plan, shelves, drawer count, room size, bed or opening. Retain realistic mirror reflections, illumination and the existing floor. This is purely a coordinated material revision, not a redesign.\nColor/material priority: image 2's grey-beige wardrobe > image 3's matching revised cabinet > image 1's previous golden oak and ivory, which are superseded. Avoid yellow, orange, caramel or blue-grey finishes. Maintain a natural soft daylight residential look and gentle warm shelf lights without warming the greige all the way back to yellow wood. Straight architectural verticals, photorealistic material texture. No text, no logos, no watermarks, no UI, no people. One single landscape image in the exact composition of image 1.",
+      "inputs": [
+        "references/generated/master-t-wardrobe-20261107/02-dressing-mirrored.png",
+        "references/revisions/master-20261107/02-bedroom-layout.png",
+        "references/generated/master-t-wardrobe-20261107/03-bed-facing-greige-r2.png"
+      ],
+      "output": "references/generated/master-t-wardrobe-20261107/04-dressing-mirrored-greige-r2.png",
+      "originalOutput": "sha256:0a8eedb0f2c903239404945835f3d992b9782b1d44344b881c6ce86cb2ce1a47"
+    }
+  ],
+  "verification": "copy-verification-r2.json"
+}

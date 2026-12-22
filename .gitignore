@@ -18,6 +18,8 @@ __pycache__/
 .asset-work/browser-evidence/
 .asset-work/sofa-tripo-r1/
 asset_exchange/sofa-tripo-r1/original/
+# Keep the account-bearing reference local; track only the redacted copy.
+/references/revisions/master-20261107/04-dressing-side-original.png
 public/releases/*/*-hd.glb
 playwright-report/
 test-results/

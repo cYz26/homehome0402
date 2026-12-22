@@ -1,0 +1,177 @@
+{
+  "date": "2026-11-07",
+  "roomId": "master",
+  "roomIdentity": "房屋西南角最大的卧室",
+  "userRequest": "参考图1、2主卧布局及T型柜，床侧采用图3效果，另一面采用图4的左右镜像效果",
+  "sourceTreatment": "原始附件按摘要标识。除图 4 另遮挡账号数字外，项目 PNG 副本只清理非显示元数据。历史像素核对指遮挡前的版本。",
+  "publicWebsiteIncluded": false,
+  "files": [
+    {
+      "source": "sha256:fc8bfe51b5f27010cfafd4a7a9f9bbd0b0fd985df6e041c04c35875168df926e",
+      "target": "references/revisions/master-20261107/01-bedroom-layout.png",
+      "role": "用户图1：主卧布局及T型柜结构",
+      "originalSha256": "fc8bfe51b5f27010cfafd4a7a9f9bbd0b0fd985df6e041c04c35875168df926e",
+      "projectSha256": "fc8bfe51b5f27010cfafd4a7a9f9bbd0b0fd985df6e041c04c35875168df926e",
+      "pixelSize": [
+        4000,
+        3000
+      ],
+      "rgbaUnchanged": true,
+      "metadataPolicy": "项目check-image-privacy.mjs的PNG白名单，仅移除非显示元数据"
+    },
+    {
+      "source": "sha256:b76b52cca385b40fea29ac1bf1367cd0c130d9f447380bb5e846f40cd040f2d6",
+      "target": "references/revisions/master-20261107/02-bedroom-layout.png",
+      "role": "用户图2：主卧布局及T型柜结构，床侧效果的主要编辑底图",
+      "originalSha256": "b76b52cca385b40fea29ac1bf1367cd0c130d9f447380bb5e846f40cd040f2d6",
+      "projectSha256": "b76b52cca385b40fea29ac1bf1367cd0c130d9f447380bb5e846f40cd040f2d6",
+      "pixelSize": [
+        3840,
+        2160
+      ],
+      "rgbaUnchanged": true,
+      "metadataPolicy": "项目check-image-privacy.mjs的PNG白名单，仅移除非显示元数据"
+    },
+    {
+      "source": "sha256:9d9c3c180e6373ce19be25570c5eab13df36e3294452269d73b6ae445a41de06",
+      "target": "references/revisions/master-20261107/03-bedside-joinery.png",
+      "role": "用户图3：靠床面床头台、书格、吊柜及挂衣区参考",
+      "originalSha256": "9d9c3c180e6373ce19be25570c5eab13df36e3294452269d73b6ae445a41de06",
+      "projectSha256": "18345cb1d8164a7aa6e64246df38c81c4449dbbc74c013be87c47247ecbf21a9",
+      "pixelSize": [
+        774,
+        1038
+      ],
+      "rgbaUnchanged": true,
+      "metadataPolicy": "项目check-image-privacy.mjs的PNG白名单，仅移除非显示元数据"
+    },
+    {
+      "source": "sha256:e1d46b1b910c7fc51ca94aaccc71e78242ad029ccd825b43e3df03b92483248a",
+      "target": "references/revisions/master-20261107/04-dressing-side-redacted.png",
+      "role": "用户图4原方向：另一面参考，设计结果须左右镜像",
+      "originalSha256": "e1d46b1b910c7fc51ca94aaccc71e78242ad029ccd825b43e3df03b92483248a",
+      "preRedactionSha256": "1c1ba795a989f837c0e14239a4c30c1c2872146affd4c89bbcbc4ace48d7f0e1",
+      "projectSha256": "0b11d1a2b1f19f5774c4bbb29fe34979ecbe53d5dfcab299b7ecba3517f76f3a",
+      "pixelSize": [
+        962,
+        1712
+      ],
+      "rgbaUnchanged": false,
+      "redaction": "仅遮挡右下角平台账号数字，保留平台标志。像素区域 [817, 1659, 944, 1693)，左上为原点。",
+      "metadataPolicy": "项目check-image-privacy.mjs的 PNG 白名单"
+    },
+    {
+      "source": "sha256:ab43aafd387ac646b6785f145e2d038579cd15b51b298b7af79921cc179acca2",
+      "target": "references/revisions/master-20261107/05-bathroom-side-dimension-plan.png",
+      "role": "本轮图1，卫生间侧 A / B 面尺寸参考",
+      "originalSha256": "ab43aafd387ac646b6785f145e2d038579cd15b51b298b7af79921cc179acca2",
+      "projectSha256": "ce8929b2388936b3ee84a1536e48a9a90f91d937a6345818fe1843c22333ac1a",
+      "pixelSize": [
+        2008,
+        1186
+      ],
+      "rgbaUnchanged": true,
+      "metadataPolicy": "项目 check-image-privacy.mjs 的 PNG 白名单"
+    },
+    {
+      "source": "sha256:c599b64b1a8e7ae16d58864155ae89e5e6ea989e4b3dd22aa7d5b15ec18265ab",
+      "target": "references/revisions/master-20261107/06-outer-door-arrow.png",
+      "role": "本轮图2，箭头标出改为一扇柜门的外段",
+      "originalSha256": "c599b64b1a8e7ae16d58864155ae89e5e6ea989e4b3dd22aa7d5b15ec18265ab",
+      "projectSha256": "1b08e4f1679a645554148b55c1dd8e8cabcc26c33f658a14f793a11acb9974ca",
+      "pixelSize": [
+        822,
+        1096
+      ],
+      "rgbaUnchanged": true,
+      "metadataPolicy": "项目 check-image-privacy.mjs 的 PNG 白名单"
+    },
+    {
+      "source": "sha256:2f3079658fae005467ff498a83b75ec5519af2ee99f52b93b0664bca80e2ad4d",
+      "target": "references/revisions/master-20261107/07-paired-handle-markup.png",
+      "role": "用户红框标出 A 面双门把手改为中缝成对布置",
+      "originalSha256": "2f3079658fae005467ff498a83b75ec5519af2ee99f52b93b0664bca80e2ad4d",
+      "projectSha256": "9410d27339131f937d3cbe0d959ae3ff987ebe2d7d28056132474407a4d45e46",
+      "pixelSize": [
+        1188,
+        1258
+      ],
+      "rgbaUnchanged": true,
+      "metadataPolicy": "项目 check-image-privacy.mjs 的 PNG 白名单"
+    },
+    {
+      "source": "sha256:0318d895ae296fd0bf9b30a5f0e1dc417183aa15ee2a3ff34a3970fefad55084",
+      "target": "references/revisions/master-20261107/08-worktop-alignment-markup.png",
+      "role": "本轮图一，红框标出 A / B 面转角处需要齐平相接的两块中部横板",
+      "originalSha256": "0318d895ae296fd0bf9b30a5f0e1dc417183aa15ee2a3ff34a3970fefad55084",
+      "projectSha256": "3776038edbad014b0abbce580099c91cf9a673a271b1d8692b6ada133603dd55",
+      "pixelSize": [
+        952,
+        1326
+      ],
+      "rgbaUnchanged": true,
+      "metadataPolicy": "项目 check-image-privacy.mjs 的 PNG 白名单"
+    }
+  ],
+  "clarifications": [
+    {
+      "date": "2026-11-07",
+      "request": "主卧指房屋中西南角最大的卧室"
+    },
+    {
+      "date": "2026-11-07",
+      "request": "衣柜主体色与用户重新附上的原图2保持颜色及材质外观一致",
+      "materialSource": "references/revisions/master-20261107/02-bedroom-layout.png",
+      "supersedes": "首轮大面积木色及纯白柜体配色"
+    },
+    {
+      "date": "2026-11-07",
+      "request": "靠卫生间一面参考图4结构：里段敞开、外段柜门，最外柜面不用挂镜子；主体色系材质仍与图1、2一致",
+      "structuralSource": "references/revisions/master-20261107/04-dressing-side-redacted.png",
+      "supersedes": "背面全开放及外端穿衣镜表达"
+    },
+    {
+      "date": "2026-11-07",
+      "request": "卫生间侧按新图1调整比例，B 面收窄。新图2箭头处改为一个柜门。",
+      "dimensionReference": "references/revisions/master-20261107/05-bathroom-side-dimension-plan.png",
+      "doorReference": "references/revisions/master-20261107/06-outer-door-arrow.png"
+    },
+    {
+      "date": "2026-11-07",
+      "request": "按标记图纠正 A 面外段为两个 50 cm 宽的柜门。",
+      "dimensionReference": "references/revisions/master-20261107/05-bathroom-side-dimension-plan.png",
+      "supersedes": "r4 外段单门"
+    },
+    {
+      "date": "2026-11-07",
+      "request": "A 面靠里和 B 面采用图4镜像的柜体结构。",
+      "structuralSource": "references/revisions/master-20261107/04-dressing-side-redacted.png"
+    },
+    {
+      "date": "2026-11-07",
+      "request": "双门把手靠在一起，位于中间。",
+      "handleReference": "references/revisions/master-20261107/07-paired-handle-markup.png"
+    },
+    {
+      "date": "2026-11-07",
+      "request": "柜体主体色和材质以再次提供的原图2为准。",
+      "materialReference": "references/revisions/master-20261107/02-bedroom-layout.png",
+      "repeatedUpload": {
+        "source": "sha256:53425cb61cdc54920a214c7f5615ac47228f2c16fbf0ede4e4bbbc8a2ca59d34",
+        "originalSha256": "53425cb61cdc54920a214c7f5615ac47228f2c16fbf0ede4e4bbbc8a2ca59d34",
+        "decodedRgbaMatchesProjectCopy": true
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "request": "红框内两块横板齐平。B 面右下柜加宽，比例和尺寸参考图二的水平镜像。",
+      "alignmentReference": "references/revisions/master-20261107/08-worktop-alignment-markup.png",
+      "proportionReference": "references/revisions/master-20261107/04-dressing-side-redacted.png",
+      "repeatedUpload": {
+        "source": "sha256:e1d46b1b910c7fc51ca94aaccc71e78242ad029ccd825b43e3df03b92483248a",
+        "originalSha256": "e1d46b1b910c7fc51ca94aaccc71e78242ad029ccd825b43e3df03b92483248a",
+        "decodedRgbaMatchesProjectCopy": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-07",
+  "tool": "built-in image_gen",
+  "kind": "AI-design-visualization-material-revision",
+  "roomId": "master",
+  "files": [
+    {
+      "source": "sha256:a36f1ee1bbf531cad32048c496eb49e9b9f9ba51c1ea329147c19b7562e75063",
+      "target": "references/generated/master-t-wardrobe-20261107/03-bed-facing-greige-r2.png",
+      "role": "当前AI草案：床侧，主体材质按用户图2修订",
+      "originalSha256": "a36f1ee1bbf531cad32048c496eb49e9b9f9ba51c1ea329147c19b7562e75063",
+      "projectSha256": "ed1075b59277027b601489f82e700160425845de76bb830a4cbc5327168228c7",
+      "pixelSize": [
+        1672,
+        941
+      ],
+      "rgbaUnchanged": true,
+      "metadataPolicy": "项目check-image-privacy.mjs的PNG白名单"
+    },
+    {
+      "source": "sha256:0a8eedb0f2c903239404945835f3d992b9782b1d44344b881c6ce86cb2ce1a47",
+      "target": "references/generated/master-t-wardrobe-20261107/04-dressing-mirrored-greige-r2.png",
+      "role": "当前AI草案：更衣侧，图4镜像，主体材质按用户图2修订",
+      "originalSha256": "0a8eedb0f2c903239404945835f3d992b9782b1d44344b881c6ce86cb2ce1a47",
+      "projectSha256": "e42288e142a0f81ce2890d3977534ae15fb00c1d96d6dd486d05f35b7d1120ff",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "rgbaUnchanged": true,
+      "metadataPolicy": "项目check-image-privacy.mjs的PNG白名单"
+    }
+  ],
+  "visualReview": {
+    "imagesViewed": 2,
+    "dominantMaterial": "浅灰米色、细竖向纹理、哑光外观；依据用户图2",
+    "bedsideFeaturesRetained": [
+      "L型床头台",
+      "下书格",
+      "小吊柜",
+      "挂衣龛",
+      "通顶柜门"
+    ],
+    "dressingFeaturesRetained": [
+      "左侧穿衣镜端板",
+      "右侧开放更衣区",
+      "上挂衣下挂裤",
+      "尽端三抽屉"
+    ],
+    "observedPeople": false,
+    "observedWatermarksOrUI": false
+  },
+  "status": "技术副本核对通过；用户视觉确认待定",
+  "limitations": [
+    "外观生成，不是同源几何渲染或柜体深度验证",
+    "未确认板材品牌、型号、实物色号或具体基材",
+    "未变更共享建筑源、GLB、网页或发布清单"
+  ],
+  "publicWebsiteIncluded": false
+}

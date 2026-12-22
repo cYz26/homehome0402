@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-07",
+  "tool": "built-in image_gen",
+  "roomId": "master",
+  "files": [
+    {
+      "source": "sha256:30b50f0ec3abf3778dd6891db353bbf2e93eec3649f6efc6ee138eed98279967",
+      "target": "references/generated/master-t-wardrobe-20261107/08-dressing-level-worktop-wide-drawers-r8.png",
+      "role": "当前卫生间侧，转角台面齐平，B 面右侧三抽柜加宽",
+      "originalSha256": "30b50f0ec3abf3778dd6891db353bbf2e93eec3649f6efc6ee138eed98279967",
+      "projectSha256": "235c4e5681fe40a6ac438f2b972cd0748cd2572ab805917e1be9e266c04256d9",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "rgbaUnchanged": true,
+      "metadataPolicy": "项目 check-image-privacy.mjs 的 PNG 白名单"
+    }
+  ],
+  "visualReview": {
+    "middleWorktop": "A 面衣服下方与 B 面抽屉上方的两块横板以同一标高在内角处齐平相接",
+    "bFaceLower": "左侧较窄开放格，右侧较宽三抽柜，画面比例约 1∶2",
+    "aFaceOuter": "双门中缝两只并排拉手",
+    "outerEndPanel": "连续整板无镜",
+    "observedPeople": false,
+    "observedWatermarksOrUI": false
+  },
+  "dimensionBasis": "B 面总宽沿用图示 1020 mm。按图二水平镜像的目测比例，左开放格与右三抽柜按约 340 / 680 mm 分配。",
+  "publicWebsiteIncluded": false
+}
